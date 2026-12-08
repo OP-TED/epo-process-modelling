@@ -1,0 +1,10 @@
+= ePO Process Modelling
+
+This repository contains the eProcurement Ontology (ePO) process models and their documentation.
+
+== Repository structure
+
+* `docs/` — Antora documentation and component configuration.
+* `models/` — Process model source files.
+
+To read the ePO Process Modelling documentation please visit: 

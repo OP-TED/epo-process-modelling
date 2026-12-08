@@ -1,0 +1,5 @@
+= ePO Process Modelling
+
+Welcome to the ePO process modelling documentation.
+
+Process model sources are stored in the `models` directory.
