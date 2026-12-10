@@ -1,0 +1,79 @@
+= Process Diagrams
+:imagesdir: ../images
+
+This page describes the procurement process diagrams modelled in PlantUML.
+
+All diagrams can be reproduced, modified, or interacted with using the PlantUML source files located in the `models/plantuml/` folder of this repository. To do so, copy the contents of the relevant `.txt` file and paste it into the https://www.plantuml.com/plantuml/uml/[PlantUML online editor], where the diagram will be rendered instantly and can be edited in real time.
+
+== Open Procedure
+
+The Open Procedure is a competitive procurement process open to all economic operators.
+
+image::plantuml/open-procedure-plantUML.png[Open Procedure]
+
+The process involves four actors: the *Public Buyer*, *TED website & PPDS/NPPDS*, the *Economic Operator*, and the *Public Procurement Eligibility Service*.
+
+. The Public Buyer configures the procedure and publishes a *Public Summary of Competition*.
+. Economic Operators discover the opportunity, compile their eligibility profile, and submit an Expression of Interest together with a First Tender within a minimum 20-day deadline.
+. The Eligibility Service verifies digital business credentials (exclusion grounds, selection criteria, origin).
+. If optional negotiations are configured, eligible operators are invited to negotiate and submit a Final Tender; otherwise the First Tenders are evaluated directly.
+. Tenders are evaluated using the Best Price-Quality Ratio (BPQR) and the contract is awarded.
+. The Public Buyer publishes a *Public Summary of Result* and, after conclusion, a *Public Summary of Contract*.
+
+== Dynamic Procedure
+
+The Dynamic Procedure establishes a pre-constituted supplier base from which individual contracts are awarded on demand.
+
+image::plantuml/dynamic-procedure-plantUML.png[Dynamic Procedure]
+
+The process involves four actors: the *Public Buyer*, *TED website & PPDS/NPPDS*, the *Economic Operator*, and the *Public Procurement Eligibility Service*.
+
+. The Public Buyer configures the procedure and publishes a *Public Summary of Competition*.
+. Economic Operators join continuously by submitting an eligibility profile; the Eligibility Service verifies their credentials.
+. For each individual acquisition, the Public Buyer informs the supplier pool of the specific purchase details.
+. Operators express interest; if interest exceeds a threshold, invitations are limited by objective criteria or random algorithmic determination.
+. Selected operators submit tenders (and final tenders if negotiations apply); tenders are evaluated using BPQR and an individual contract is awarded.
+. The Public Buyer publishes a *Public Summary of Result* and a *Public Summary of Contract*.
+
+== Innovation Procedure
+
+The Innovation Procedure supports the development and deployment of innovative solutions through a multi-phase process.
+
+image::plantuml/innovation-procedure-plantUML.png[Innovation Procedure]
+
+The process involves four actors: the *Public Buyer*, *TED website & PPDS/NPPDS*, the *Economic Operator*, and the *Public Procurement Eligibility Service*.
+
+. The Public Buyer determines the societal challenge and publishes a *Public Summary of Consultation*; a consultation is conducted and its results published.
+. A *Public Summary of Competition* is published; operators submit eligibility profiles and innovative solution proposals.
+. Phase 1: the Eligibility Service verifies credentials and the Public Buyer verifies minimum functional requirements.
+. Phase 2: proposals are scored via a Value Assessment Framework; top proposals are selected for a testing and validation phase of up to two years.
+. After a final assessment, successful operators are invited to negotiate a deployment contract; the contract is awarded using BPQR.
+. The Public Buyer publishes a *Public Summary of Result* and a *Public Summary of Contract*.
+
+== Special Procedure (Direct Award)
+
+The Special Procedure allows a contract to be awarded directly without prior competition, reserved for exceptional circumstances.
+
+image::plantuml/special-procedure-plantUML.png[Special Procedure]
+
+The process involves three actors: the *Public Buyer*, *TED website & PPDS/NPPDS*, and the *Economic Operator*.
+
+. The Public Buyer identifies an exceptional circumstance (extreme urgency, technical exclusivity, etc.) and directly requests a solution from a specific operator.
+. The operator provides the requested solution and the Public Buyer awards the contract directly.
+. The Public Buyer publishes a *Public Summary of Result* including a mandatory legal justification, and after conclusion a *Public Summary of Contract*.
+
+== Contract Modification and Completion
+
+This process covers the lifecycle of a public contract after award, including substantial modifications and final completion.
+
+image::plantuml/contract-modification-completion-plantUML.png[Contract Modification and Completion]
+
+The process involves three actors: the *Public Buyer*, *TED website & PPDS/NPPDS*, and the *Economic Operator*.
+
+. After concluding the contract, the Public Buyer publishes a *Public Summary of Contract* within 20 days.
+. If a substantial modification is needed (Art. 106 / 125):
+** In an Art. 48 emergency: the modification is executed first, then a *Public Summary of Modification* is published within 20 days.
+** If the modification exceeds 50% of the initial value: a *Public Summary of Modification* is published *before* execution (ex-ante).
+** Otherwise: the modification is executed first, then published within 20 days.
+. If no modification is needed, the operator performs the contract as agreed (including any Art. 105 adjustment clauses).
+. Upon full performance, premature termination, or non-conclusion, the Public Buyer publishes a *Public Summary of Completion* within 20 days and closes the lifecycle, retaining documentation for a minimum of three years.

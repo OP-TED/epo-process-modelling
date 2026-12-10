@@ -1,0 +1,96 @@
+@startuml
+skinparam activity {
+  BackgroundColor White
+  BorderColor Black
+  ArrowColor Black
+}
+
+<style>
+header {
+HorizontalAlignment left
+FontSize 20
+FontColor red
+Margin 10
+}
+</style>
+
+leftheader
+**DRAFT**
+endheader
+
+|#E8F8F5|Public Buyer|
+|#FDEDEC|TED website & PPDS/NPPDS|
+|#EBF5FB|Economic Operator|
+|#FEF9E7|Public Procurement Eligibility Service|
+
+|Public Buyer|
+start
+:Configure Open Procedure
+(Set optional selection criteria & negotiations);
+:**Publish Public Summary Of Competition**; <<#edecfd>>
+
+|TED website & PPDS/NPPDS|
+:Publish & make Public Summary Available;
+
+|Economic Operator|
+:Discover Procurement Opportunity;
+:Compile Eligibility Profile;
+:Prepare Expression of Interest (EoI) & First Tender;
+
+|Public Procurement Eligibility Service|
+:Verify Digital Business Credentials
+(Exclusion grounds, selection criteria, origin);
+
+|Economic Operator|
+:Process simultaneous submission
+(EoI + First Tender + Eligibility Profile)
+within minimum 20-day deadline;
+
+|Public Buyer|
+:Receive submissions;
+:Verify operator eligibility;
+
+if (Has Optional Negotiations?) then (Yes)
+    :Issue Invitation to Negotiate
+    to eligible operators;
+    
+    |Economic Operator|
+    :Participate in Negotiations;
+    
+    |Public Buyer|
+    :Conclude Negotiations;
+    :Request Final Tenders;
+    
+    |Economic Operator|
+    :Submit Final Tender;
+    
+    |Public Buyer|
+    :Evaluate Final Tenders using
+    Best Price-Quality Ratio (BPQR);
+else (No)
+    |Public Buyer|
+    :Evaluate First Tenders using
+    Best Price-Quality Ratio (BPQR);
+endif
+
+:Award Contract to successful tenderer;
+
+|Economic Operator|
+:Receive Award Decision Notification;
+
+|Public Buyer|
+:**Publish Public Summary Of Result**; <<#edecfd>>
+
+|TED website & PPDS/NPPDS|
+:Publish & make Public Summary Available;
+
+|Public Buyer|
+:Conclude legally binding Public Contract;
+:**Publish Public Summary Of Contract**; <<#edecfd>>
+
+|TED website & PPDS/NPPDS|
+:Publish & make Public Summary Available;
+    
+|Public Buyer|
+stop
+@enduml

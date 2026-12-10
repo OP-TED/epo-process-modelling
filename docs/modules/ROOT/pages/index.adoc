@@ -1,5 +1,15 @@
 = ePO Process Modelling
 
-Welcome to the ePO process modelling documentation.
+This documentation covers the process models for the procurement procedures defined in the https://single-market-economy.ec.europa.eu/publications/proposal-regulation-public-contracts-and-concessions_en[European Commission's proposal for a new Public Procurement Act (PPA)]. The models describe the end-to-end procurement workflows capturing the interactions between Public Buyers, Economic Operators, publication platforms (TED / PPDS / NPPDS), and eligibility verification services.
 
-Process model sources are stored in the `models` directory.
+The following procurement procedures are modelled:
+
+* *Open Procedure* — competitive process open to all economic operators.
+* *Dynamic Procedure* — pre-constituted supplier base with on-demand individual contract awards.
+* *Innovation Procedure* — multi-phase development and deployment of innovative solutions.
+* *Special Procedure* — direct award reserved for exceptional circumstances.
+* *Contract Modification and Completion* — post-award lifecycle covering modifications and contract closure.
+
+Process diagrams are available on the xref:process-diagrams-plantuml.adoc[Process Diagrams] page. Source files for all diagrams are located in the `models/plantuml/` folder and can be edited using the https://www.plantuml.com/plantuml/uml/[PlantUML online editor].
+
+NOTE: All diagrams are currently drafts. Modifications are foreseen as the PPA undergoes public review and the legislative text evolves.

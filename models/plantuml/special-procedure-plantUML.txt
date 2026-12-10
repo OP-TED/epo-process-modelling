@@ -1,0 +1,59 @@
+@startuml
+skinparam activity {
+  BackgroundColor White
+  BorderColor Black
+  ArrowColor Black
+}
+
+<style>
+header {
+HorizontalAlignment left
+FontSize 20
+FontColor red
+Margin 10
+}
+</style>
+
+leftheader
+**DRAFT**
+endheader
+
+|#E8F8F5|Public Buyer|
+|#FDEDEC|TED website & PPDS/NPPDS|
+|#EBF5FB|Economic Operator|
+
+|Public Buyer|
+start
+:Identify exceptional circumstance
+(Extreme urgency, technical exclusivity, etc.);
+:Directly request solution
+(Invite to negotiate, request tender,
+or request invoice);
+
+|Economic Operator|
+:Provide requested solution;
+
+|Public Buyer|
+:Award Contract directly
+(No prior competition);
+
+|Economic Operator|
+:Receive Award Decision Notification;
+
+|Public Buyer|
+:**Publish Public Summary Of Result**
+(Include mandatory legal justification); <<#edecfd>>
+
+|TED website & PPDS/NPPDS|
+:Publish & make Public Summary Available;
+
+|Public Buyer|
+:Conclude legally binding Public Contract;
+:**Publish Public Summary Of Contract**; <<#edecfd>>
+
+|TED website & PPDS/NPPDS|
+:Publish & make Public Summary Available;
+    
+|Public Buyer|
+stop
+@enduml

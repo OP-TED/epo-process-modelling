@@ -1,0 +1,88 @@
+@startuml
+skinparam activity {
+  BackgroundColor White
+  BorderColor Black
+  ArrowColor Black
+}
+
+<style>
+header {
+HorizontalAlignment left
+FontSize 20
+FontColor red
+Margin 10
+}
+</style>
+
+leftheader
+**DRAFT**
+endheader
+
+|#E8F8F5|Public Buyer|
+|#FDEDEC|TED website & PPDS/NPPDS|
+|#EBF5FB|Economic Operator|
+
+|Public Buyer|
+start
+:Conclude legally binding Public Contract;
+:**Publish Public Summary Of Contract**
+(Within 20 days of conclusion); <<#edecfd>>
+
+|TED website & PPDS/NPPDS|
+:Publish & make Public Summary Available
+(OJS within 5 days; NPPDS to PPDS max 10 days);
+
+|Public Buyer|
+if (Substantial Modification Needed?\n(Art. 106 / 125)) then (Yes)
+    :Verify conditions & record written justification
+    (Preserve initial economic balance);
+    
+    if (Is it an Art. 48 emergency?) then (Yes)
+        |Public Buyer|
+        :Execute Contract Modification;
+        :**Publish Public Summary Of Modification**
+        (Within 20 days of modification); <<#edecfd>>
+     
+    else (No)
+        |Public Buyer|
+        if (Exceeds 50% of initial value) then (Yes)      
+            :**Publish Public Summary Of Modification**
+             BEFORE executing modification (Ex-ante); <<#edecfd>>
+            :Execute Contract Modification;
+
+        else (No)
+            |Public Buyer|
+            :Execute Contract Modification;
+            :**Publish Public Summary Of Modification**
+            (Within 20 days of modification); <<#edecfd>>
+        endif
+    endif
+    
+    |TED website & PPDS/NPPDS|
+    :Publish & make Public Summary Available;
+
+    |Economic Operator|
+    :Perform Modified Contract Terms;
+else (No)
+    |Economic Operator|
+    :Perform Contract
+    (Incl. Art. 105 adjustment clauses, if any);
+endif
+
+|Public Buyer|
+:Confirm Full Performance, Premature Termination,
+or Non-Conclusion of Contract;
+:**Publish Public Summary Of Completion**
+(Within 20 days of event); <<#edecfd>>
+
+|TED website & PPDS/NPPDS|
+:Publish & make Public Summary Available
+(OJS within 5 days; NPPDS to PPDS max 10 days);
+:Return Proof of Publication to Public Buyer;
+
+|Public Buyer|
+:Close Lifecycle & Retain Documentation
+(Min. 3 years from award);
+
+stop
+@enduml
