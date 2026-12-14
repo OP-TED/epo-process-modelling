@@ -10,6 +10,6 @@ The following procurement procedures are modelled:
 * *Special Procedure* — direct award reserved for exceptional circumstances.
 * *Contract Modification and Completion* — post-award lifecycle covering modifications and contract closure.
 
-Process diagrams are available on the xref:process-diagrams-plantuml.adoc[Process Diagrams] page. Source files for all diagrams are located in the `models/plantuml/` folder and can be edited using the https://www.plantuml.com/plantuml/uml/[PlantUML online editor].
+Process diagrams are available on the xref:process-diagrams-plantuml.adoc[Process Diagrams] page. Source files for all diagrams are located in the xref:https://github.com/OP-TED/epo-process-modelling/tree/main/models/plantuml[`models/plantuml/`] folder and can be edited using the xref:https://www.plantuml.com/plantuml/uml/[PlantUML online editor].
 
 NOTE: All diagrams are currently drafts. Modifications are foreseen as the PPA undergoes public review and the legislative text evolves.

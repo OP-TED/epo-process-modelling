@@ -1,2 +1,2 @@
-* xref:index.adoc[Home]
+* xref:index.adoc[Introduction]
 * xref:process-diagrams-plantuml.adoc[Process Diagrams]
