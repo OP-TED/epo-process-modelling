@@ -3,7 +3,7 @@
 
 This page describes the procurement process diagrams modelled in PlantUML.
 
-All diagrams can be reproduced, modified, or interacted with using the PlantUML source files located in the `models/plantuml/` folder of this repository. To do so, copy the contents of the relevant `.txt` file and paste it into the https://www.plantuml.com/plantuml/uml/[PlantUML online editor], where the diagram will be rendered instantly and can be edited in real time.
+All diagrams can be reproduced, modified, or interacted with using the PlantUML source files located in the `models/plantuml/` folder of the associated xref:https://github.com/OP-TED/epo-process-modelling[Github repository]. To do so, copy the contents of the relevant `.txt` file and paste it into the https://www.plantuml.com/plantuml/uml/[PlantUML online editor], where the diagram will be rendered instantly and can be edited in real time.
 
 == Open Procedure
 
